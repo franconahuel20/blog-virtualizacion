@@ -1,0 +1,9 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" rx="80" fill="#0f172a"/>
+  <circle cx="450" cy="315" r="150" fill="#67e8f9"/>
+  <path d="M190 770C220 610 320 525 450 525C580 525 680 610 710 770H190Z" fill="#22d3ee"/>
+  <circle cx="390" cy="295" r="18" fill="#0f172a"/>
+  <circle cx="510" cy="295" r="18" fill="#0f172a"/>
+  <path d="M390 380C425 410 475 410 510 380" stroke="#0f172a" stroke-width="24" stroke-linecap="round"/>
+  <text x="450" y="830" text-anchor="middle" fill="#e0f2fe" font-family="Arial" font-size="46" font-weight="700">Imagen Personal</text>
+</svg>
